@@ -29,7 +29,24 @@ I specialize in identifying and engaging top-tier engineering talent across the 
 | AI & Data | Machine Learning, Data Engineering, Data Science |
 | Cloud & Infra | Cloud Engineers, DevOps, SRE, Platform Engineering |
 | Specialized | Security Engineers, Embedded Systems, Firmware |
+---
+
+### 🌐 Let's Connect
+
+- 💼 [LinkedIn](www.linkedin.com/in/harmeettkaur)
+- 📧 kaurmeet@amazon.com
+- 🌍 Based in India
 
 ---
 
-### 📊 My Sourcing Approach
+### ⭐ Why I'm on GitHub
+
+I believe great sourcing means understanding the communities where engineers build and grow. I'm here to learn, engage authentically, and connect talented people with opportunities that match their ambitions — not just keywords.
+
+---
+
+> *"Great sourcing isn't about finding people — it's about finding the right people and telling them a story worth listening to."*
+
+---
+
+*Open to connecting with engineers, hiring managers, and fellow recruiters. Let's build something great together.*
